@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap');
+
+:root {
+    /* Backgrounds */
+    --color-background: #FFF9F5;
+    --color-surface: #FFFFFF;
+
+    /* Text */
+    --color-text: #4A3F45;
+    --color-text-muted: #9C8D93;
+    --color-heading: #3F343A;
+    --color-placeholder: #B8A9AE;
+
+    /* Borders */
+    --color-border: #F0E4E8;
+    --color-border-focus: #F4A6B7;
+
+    /* Buttons */
+    --color-button: #F4A6B7;
+    --color-button-hover: #C9A9DD;
+    --color-button-text: #FFFFFF;
+
+    /* Accent */
+    --color-accent: #C9A9DD;
+
+    /* Feedback */
+    --color-error: #E88C8C;
+    --color-success: #A8D5BA;
+
+    /* Fonts */
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Quicksand', sans-serif;
+
+    /* Radius */
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+
+    /* Effects */
+    --shadow-soft: 0 4px 20px rgba(244, 166, 183, 0.15);
+}
+
+/* Viewport foundation */
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+.mainContainer {
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+}
+.mainContainer .sidePic{
+    height: 100%;
+    width: 35%;
+}
+.mainContainer .sidePic img{
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+.mainContainer .contentWrap{
+    display: flex;
+    flex-direction: column;
+}
+.contentWrap main{
+    flex: 2;
+}
+.contentWrap header{
+    flex: 2;
+}
+.contentWrap footer{
+    flex: 1;
+}
