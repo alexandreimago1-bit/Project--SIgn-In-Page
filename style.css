@@ -38,6 +38,12 @@
 
     /* Effects */
     --shadow-soft: 0 4px 20px rgba(244, 166, 183, 0.15);
+
+    /* Font Sizes */
+    --font-size-header: 1.75rem;
+    --font-size-button: 1rem;
+    --font-size-label: 0.95rem;
+    --font-size-input: 1rem;
 }
 
 /* Viewport foundation */
@@ -64,13 +70,118 @@ body {
 .mainContainer .contentWrap{
     display: flex;
     flex-direction: column;
+    flex: 1;
 }
 .contentWrap main{
-    flex: 2;
+    flex: 1;
 }
 .contentWrap header{
-    flex: 2;
+    flex: 1;
 }
 .contentWrap footer{
     flex: 1;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: baseline;
+    font-family: var(--font-heading);
+    padding-bottom: 25px;
+    padding: 30px;
+    gap: 20px;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    border: 1px solid var(--color-border) ;
+}
+ p{
+    font-size: var(--font-size-header);
+    width: 750px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+}
+main{
+    background-color: var(--color-background);
+    font-family: var(--font-body);
+    color: var(--color-text);
+}
+form p{
+    padding: 20px;
+}
+form .wholeContainer{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.wholeContainer .rows{
+    display: flex;
+    gap: 10px;
+}
+
+.contentWrap footer {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px 30px;
+    background-color: var(--color-background);
+}
+footer button {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-button);
+    font-weight: 600;
+    color: var(--color-button-text);
+    background-color: var(--color-button);
+    border: none;
+    border-radius: var(--radius-sm);
+    padding: 12px 28px;
+    cursor: pointer;
+}
+
+footer button:hover {
+    background-color: var(--color-button-hover);
+}
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+}
+
+footer a {
+    color: var(--color-accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+.wholeContainer .rows {
+    display: flex;
+    gap: 30px;
+}
+
+.rows > div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+}
+label {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-label);
+    font-weight: 600;
+    letter-spacing: 0.05em;
+}
+input {
+    font-family: var(--font-body);
+    font-size: var(--font-size-input);
+    padding: 10px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-surface);
+    color: var(--color-text);
 }
